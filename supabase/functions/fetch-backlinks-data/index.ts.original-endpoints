@@ -1,0 +1,11 @@
+// Original endpoints configuration (before site stats fix)
+const validEndpoints = [
+  'timeseries_summary',
+  'anchors',
+  'backlinks',
+  'domain_pages',
+  'competitors',
+];
+
+// Original URL construction (before site stats fix)
+const dfsUrl = `${DFS_API_BASE_URL}/${payload.endpoint}/live`;

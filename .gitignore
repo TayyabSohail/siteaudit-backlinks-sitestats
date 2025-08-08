@@ -1,0 +1,91 @@
+# Environment files - CRITICAL
+.env
+.env.*
+*.env
+.env.local
+.env.production
+.env.development
+
+# Dependencies
+node_modules/
+.pnpm-store/
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Build outputs
+.next/
+/out/
+dist/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs
+*.log
+server*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+*.pem
+
+# IDE
+.vscode/
+.idea/
+
+# Vercel
+.vercel
+
+# Test artifacts
+test/
+auth-integration-test-results.json
+comprehensive-qa-audit-report.md
+qa-manual-audit-report.txt
+AUTHENTICATION_TEST_REPORT.md
+
+# Debug files
+debug-*.js
+investigate-*.js
+fix-*.js
+qa-*.js
+check-*.js
+verify-*.js
+analyze-*.js
+*-test.js
+*-audit.js
+*-test.sh
+manual-*.sql
+
+# Temporary/work files
+*.backup*
+*.original
+*-summary.md
+*-report.md
+*-plan.md
+invoke_payload.json
+edge-function*.md
+deploy-*.sh
+backup-*.md
+
+# Documentation mess
+docs/Cuppa Screenshots/
+docs/Backlinks/clicks.so/
+docs/Backlinks/responses/
+
+# Tools and utils
+tools/
+utils/
+examples/
+
+# Supabase local (keep functions and migrations)
+supabase/.temp/
+supabase/.branches/

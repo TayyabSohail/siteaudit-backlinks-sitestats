@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer base {
+  :root {
+    --background: 260 30% 100%;
+    --foreground: 260 51% 4%;
+    --muted: 20 18% 95%;
+    --muted-foreground: 20 5% 26%;
+    --popover: 0 0% 99%;
+    --popover-foreground: 260 51% 3%;
+    --card: 0 0% 99%;
+    --card-foreground: 260 51% 3%;
+    --border: 260 5% 94%;
+    --input: 260 5% 94%;
+    --primary: 260 99% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 20 99% 42%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 140 99% 42%;
+    --accent-foreground: 140 99% 2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --ring: 260 99% 42%;
+    --chart-1: 260 99% 42%;
+    --chart-2: 20 99% 42%;
+    --chart-3: 140 99% 42%;
+    --chart-4: 20 99% 45%;
+    --chart-5: 260 102% 42%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 260 49% 4%;
+    --foreground: 260 34% 100%;
+    --muted: 20 18% 5%;
+    --muted-foreground: 20 5% 74%;
+    --popover: 260 49% 5%;
+    --popover-foreground: 0 0% 100%;
+    --card: 260 49% 5%;
+    --card-foreground: 0 0% 100%;
+    --border: 260 5% 11%;
+    --input: 260 5% 11%;
+    --primary: 260 99% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 20 99% 42%;
+    --secondary-foreground: 0 0% 100%;
+    --accent: 140 99% 42%;
+    --accent-foreground: 140 99% 2%;
+    --destructive: 2 88% 46%;
+    --destructive-foreground: 0 0% 100%;
+    --ring: 260 99% 42%;
+    --chart-1: 260 99% 42%;
+    --chart-2: 20 99% 42%;
+    --chart-3: 140 99% 42%;
+    --chart-4: 20 99% 45%;
+    --chart-5: 260 102% 42%;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+}
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+.success-box {
+  @apply bg-green-500 text-white dark:bg-green-700;
+}
+
+.warning-box {
+  @apply bg-amber-500 text-white dark:bg-amber-700;
+}
+
+.notice-box {
+  @apply bg-lime-500 text-white dark:bg-lime-700;
+}
+
+.alert-box {
+  @apply bg-orange-500 text-white dark:bg-orange-700;
+}
+
+.error-box {
+  @apply bg-red-500 text-white dark:bg-red-700;
+}
+
+.info-box {
+  @apply bg-blue-500 text-white dark:bg-blue-700;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+  width: 0 !important;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

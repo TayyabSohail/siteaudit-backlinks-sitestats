@@ -5,6 +5,8 @@ import { z } from 'zod';
 
 import { authActionClient } from '@/lib/server/safe-action';
 
+import { env } from '@/env';
+
 // --- Zod Schemas for Input Validation ---
 const InitiateAuditSchema = z.object({
   target: z.string().min(1, 'Target domain/URL is required.'),
@@ -20,10 +22,7 @@ const GetAuditResultsSchema = z.object({
 });
 
 // --- Environment Variables (Server-Side) ---
-const pingbackUrl = process.env.SUPABASE_AUDIT_PINGBACK_URL;
-if (!pingbackUrl) {
-  console.error('Missing SUPABASE_AUDIT_PINGBACK_URL in server environment');
-}
+const pingbackUrl = env.SUPABASE_AUDIT_PINGBACK_URL;
 
 // --- Action: Initiate Audit ---
 export const initiateAudit = authActionClient

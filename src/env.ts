@@ -2,7 +2,9 @@ import { createEnv } from '@t3-oss/env-nextjs';
 import { z } from 'zod';
 
 export const env = createEnv({
-  server: {},
+  server: {
+    SUPABASE_AUDIT_PINGBACK_URL: z.string().url(),
+  },
   client: {
     NEXT_PUBLIC_SUPABASE_URL: z.string().url(),
     NEXT_PUBLIC_SUPABASE_ANON_KEY: z.string(),
@@ -16,5 +18,6 @@ export const env = createEnv({
     NEXT_PUBLIC_DARK_MODE: process.env.NEXT_PUBLIC_DARK_MODE,
     NEXT_PUBLIC_TEST_MODE: process.env.NEXT_PUBLIC_TEST_MODE,
     NEXT_PUBLIC_SANDBOX_ENABLED: process.env.NEXT_PUBLIC_SANDBOX_ENABLED,
+    SUPABASE_AUDIT_PINGBACK_URL: process.env.SUPABASE_AUDIT_PINGBACK_URL,
   },
 });

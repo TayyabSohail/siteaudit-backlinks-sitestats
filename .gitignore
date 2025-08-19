@@ -83,7 +83,6 @@ docs/Backlinks/responses/
 
 # Tools and utils
 tools/
-utils/
 examples/
 
 # Supabase local (keep functions and migrations)
